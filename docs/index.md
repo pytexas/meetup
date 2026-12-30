@@ -19,7 +19,7 @@ of Texas and beyond.
 
 [![Temporal Logo](assets/images/temporal_logo.png){align=center width="300"}](https://temporal.io)
 
-Thank you to Temporal, the first annual sponsor of the PyTexas Meetup, for supporting the meetup throughout 2027.
+Thank you to Temporal, the first annual sponsor of the PyTexas Meetup. Their support allows us to run our virtual meetup and support other in-person meetups throughout the state of Texas.
 
 ## Upcoming PyTexas Meetups
 
