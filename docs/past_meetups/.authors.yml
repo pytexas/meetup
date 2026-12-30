@@ -2,7 +2,7 @@ authors:
   masonegger:
     name: Mason Egger
     description: Developer, Educator, Community Organizer
-    avatar: https://github.com/masonegger.png
+    avatar: assets/images/masonegger.jpg
   thejcannon:
     name: Josh Cannon
     description: "Josh is an avid lover of tooling that accelerates developers, including being a maintainer of the Polyglot Open-Source Build System: Pants. In his free time, Josh enjoys laser cutting/engraving and his wonderful family."
@@ -130,5 +130,5 @@ authors:
     avatar: assets/images/pavankota.png
   kritifaujdar:
     name: Kriti Faujdar
-    description: Kriti is a Senior Product Manager in Agentic Security at Microsoft, applying large language models and AI to cybersecurity challenges and building trustworthy AI systems. She previously worked on Azure AI initiatives and began her career as a research scientist at ISRO, building anomaly detection and autonomous operations software for more than 20 satellite missions.
+    description: Kriti is a Lead Product Manager at Yelp working on agentic systems, applying large language models to real-world problems and building AI systems people can trust. She previously led security foundation model work at Microsoft, worked on Azure AI initiatives, and began her career as a research scientist at ISRO, building anomaly detection and autonomous operations software for more than 20 satellite missions.
     avatar: assets/images/kritifaujdar.jpg
