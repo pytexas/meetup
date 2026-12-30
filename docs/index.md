@@ -15,6 +15,12 @@ of Texas and beyond.
 [Join the Discord :fontawesome-brands-discord:](https://discord.gg/pytexas){ .md-button .md-button--primary}
 [Speak at the PyTexas Meetup :fontawesome-solid-person-chalkboard:](https://forms.gle/u2HwuZGmPBj9n9bQ6){ .md-button .md-button--primary}
 
+## Meetup Sponsor
+
+[![Temporal Logo](assets/images/temporal_logo.png){align=center width="300"}](https://temporal.io)
+
+Thank you to Temporal, the first annual sponsor of the PyTexas Meetup, for supporting the meetup throughout 2027.
+
 ## Upcoming PyTexas Meetups
 
 ### January Meetup - January 5, 2027
@@ -22,6 +28,8 @@ of Texas and beyond.
 **Your Agents Need Durability** - Mason Egger
 
 AI agents are distributed systems, and distributed systems fail in spectacular ways. Learn how Durable Execution gives your agents automatic retries, persisted state, and crash recovery, so a failed tool call or outage can pick up right where it left off.
+
+_This month's talk is presented by our sponsor, Temporal._
 
 [RSVP Here :fontawesome-solid-ticket:](https://pytexas.org/meetup/join){ .md-button .md-button--primary }
 
