@@ -113,6 +113,15 @@ The site may be several months behind, and main may have moved since the local c
 Fetch origin, start a feature branch from up-to-date main, and check which meetups are already archived in `docs/past_meetups/posts/` before deciding what to archive.
 Never commit to main; Mason merges PRs himself.
 
+### When the Deploy Does Not Happen
+
+After Mason merges, "Check Links" runs on main and the "ci" workflow deploys on its success with `uv run mkdocs gh-deploy --force`.
+If runs sit in "queued" with no runner for more than a few minutes (every run, not just one), GitHub is not handing the org runners; the repo cannot fix that.
+On 2026-12-30 this lasted over an hour with GitHub's status page green.
+The fallback, on Mason's say-so because it is a production push: cancel the queued runs (`gh run cancel <id>`), then from an up-to-date main run `uv sync && uv run mkdocs gh-deploy --force`, which is exactly the CI step.
+Pages then builds the new `gh-pages` commit itself; if `gh api repos/pytexas/meetup/pages/builds/latest` sits in "building" or reports "Page build failed", request a fresh build with `gh api -X POST repos/pytexas/meetup/pages/builds` and poll the homepage.
+Org-level Actions settings and runner groups need the `admin:org` scope, which the `gh` token here lacks; that check is Mason's.
+
 ### Step 3: Archive the Current Meetup
 
 Create a new file at `docs/past_meetups/posts/YYYY-MM-DD.md` where the date is the date
