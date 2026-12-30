@@ -17,14 +17,14 @@ of Texas and beyond.
 
 ## Upcoming PyTexas Meetups
 
-### December Meetup - December 1, 2026
+### January Meetup - January 5, 2027
 
-**Securing the AI Stack: From Models to Agents to Infrastructure** - Kriti Faujdar
+**Your Agents Need Durability** - Mason Egger
 
-A practical, layered security framework for production AI systems. This talk covers model-level risks like prompt injection and jailbreaks, agent and application risks, tool and MCP security, and infrastructure concerns such as sandboxing, secrets, and egress. Each layer comes with its threat model and concrete defensive patterns, and attendees leave with a defense-in-depth mental model and a checklist they can apply to their own AI systems.
+AI agents are distributed systems, and distributed systems fail in spectacular ways. Learn how Durable Execution gives your agents automatic retries, persisted state, and crash recovery, so a failed tool call or outage can pick up right where it left off.
 
 [RSVP Here :fontawesome-solid-ticket:](https://pytexas.org/meetup/join){ .md-button .md-button--primary }
 
-![Kriti Faujdar Headshot](assets/images/kritifaujdar.jpg){: style="height:150px;width:150px" align=left}
+![Mason Egger Headshot](assets/images/masonegger.jpg){: style="height:150px;width:150px" align=left}
 
-_KKriti Faujdar is a Lead Product Manager at Yelp, where she works on agentic systems. She focuses on applying large language models to real-world problems and on building AI systems people can trust. Before Yelp she led security foundation model work at Microsoft, applying LLMs to cybersecurity challenges, and earlier worked on Azure AI initiatives that brought leading generative AI models to developers worldwide. She began her career as a research scientist at ISRO, where she spent seven years building anomaly detection and autonomous operations software for more than 20 satellite missions. She speaks and writes on securing AI systems, AI evaluation, and getting AI from prototype into production._
+_Mason is currently a Senior Solutions Architect at Temporal Technologies, where he works with customers to architect and implement durable execution solutions. He specializes in Python, distributed systems, building community, and creating developer-focused educational content. He has held roles in the Developer Relations departments at Temporal, Gretel, and DigitalOcean. Prior to moving to Developer Relations, he held engineering roles at Forcepoint (Raytheon) and Vrbo (Expedia). He’s an avid programmer, speaker, educator, and writer/blogger. He is President of the PyTexas Foundation, Conference Chair of the PyTexas Conference, and a founding organizer of the PyTexas Meetup. He was made a PSF Fellow in October 2025._
